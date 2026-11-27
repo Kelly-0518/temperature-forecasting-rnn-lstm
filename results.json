@@ -1,0 +1,170 @@
+{
+  "test_metrics": [
+    {
+      "Model": "SimpleRNN",
+      "MAE (\u00b0C)": 1.772,
+      "RMSE (\u00b0C)": 2.277,
+      "R\u00b2": 0.651,
+      "Within \u00b12 \u00b0C (%)": 62.74
+    },
+    {
+      "Model": "LSTM",
+      "MAE (\u00b0C)": 1.832,
+      "RMSE (\u00b0C)": 2.358,
+      "R\u00b2": 0.626,
+      "Within \u00b12 \u00b0C (%)": 61.096
+    },
+    {
+      "Model": "Naive",
+      "MAE (\u00b0C)": 2.025,
+      "RMSE (\u00b0C)": 2.582,
+      "R\u00b2": 0.552,
+      "Within \u00b12 \u00b0C (%)": 58.904
+    },
+    {
+      "Model": "30-day mean",
+      "MAE (\u00b0C)": 2.041,
+      "RMSE (\u00b0C)": 2.684,
+      "R\u00b2": 0.515,
+      "Within \u00b12 \u00b0C (%)": 59.726
+    }
+  ],
+  "horizon_mae": [
+    {
+      "Horizon": "t+1",
+      "SimpleRNN": 1.784000039100647,
+      "LSTM": 1.8420000076293945,
+      "Naive": 2.0369999408721924,
+      "30-day mean": 2.061000108718872
+    },
+    {
+      "Horizon": "t+2",
+      "SimpleRNN": 2.115999937057495,
+      "LSTM": 2.2070000171661377,
+      "Naive": 2.6559998989105225,
+      "30-day mean": 2.0989999771118164
+    },
+    {
+      "Horizon": "t+3",
+      "SimpleRNN": 2.1659998893737793,
+      "LSTM": 2.2639999389648438,
+      "Naive": 2.8550000190734863,
+      "30-day mean": 2.127000093460083
+    },
+    {
+      "Horizon": "t+4",
+      "SimpleRNN": 2.1540000438690186,
+      "LSTM": 2.263000011444092,
+      "Naive": 2.7850000858306885,
+      "30-day mean": 2.1440000534057617
+    },
+    {
+      "Horizon": "t+5",
+      "SimpleRNN": 2.1640000343322754,
+      "LSTM": 2.2769999504089355,
+      "Naive": 2.7769999504089355,
+      "30-day mean": 2.1579999923706055
+    },
+    {
+      "Horizon": "t+6",
+      "SimpleRNN": 2.181999921798706,
+      "LSTM": 2.308000087738037,
+      "Naive": 2.8570001125335693,
+      "30-day mean": 2.1730000972747803
+    },
+    {
+      "Horizon": "t+7",
+      "SimpleRNN": 2.197000026702881,
+      "LSTM": 2.322000026702881,
+      "Naive": 2.7829999923706055,
+      "30-day mean": 2.188999891281128
+    }
+  ],
+  "training": {
+    "SimpleRNN": {
+      "epochs_run": 22,
+      "best_epoch": 14,
+      "best_val_mse": 0.006818046793341637,
+      "params": 7361,
+      "train_seconds": 22.0
+    },
+    "LSTM": {
+      "epochs_run": 31,
+      "best_epoch": 23,
+      "best_val_mse": 0.007232547737658024,
+      "params": 29345,
+      "train_seconds": 49.0
+    }
+  },
+  "seed_mae": [
+    {
+      "Seed": 1,
+      "LSTM": 1.76,
+      "SimpleRNN": 1.752
+    },
+    {
+      "Seed": 7,
+      "LSTM": 1.764,
+      "SimpleRNN": 1.753
+    },
+    {
+      "Seed": 42,
+      "LSTM": 1.832,
+      "SimpleRNN": 1.772
+    },
+    {
+      "Seed": 123,
+      "LSTM": 1.807,
+      "SimpleRNN": 1.786
+    }
+  ],
+  "seed_summary": {
+    "SimpleRNN": {
+      "mae_mean": 1.766,
+      "mae_std": 0.016,
+      "rmse_mean": 2.28
+    },
+    "LSTM": {
+      "mae_mean": 1.791,
+      "mae_std": 0.035,
+      "rmse_mean": 2.313
+    }
+  },
+  "future_forecast": [
+    {
+      "Date": "1991-01-01",
+      "SimpleRNN": "12.9",
+      "LSTM": "12.43"
+    },
+    {
+      "Date": "1991-01-02",
+      "SimpleRNN": "13.1",
+      "LSTM": "12.54"
+    },
+    {
+      "Date": "1991-01-03",
+      "SimpleRNN": "13.08",
+      "LSTM": "12.37"
+    },
+    {
+      "Date": "1991-01-04",
+      "SimpleRNN": "13.07",
+      "LSTM": "12.28"
+    },
+    {
+      "Date": "1991-01-05",
+      "SimpleRNN": "12.85",
+      "LSTM": "12.2"
+    },
+    {
+      "Date": "1991-01-06",
+      "SimpleRNN": "12.69",
+      "LSTM": "12.12"
+    },
+    {
+      "Date": "1991-01-07",
+      "SimpleRNN": "12.63",
+      "LSTM": "12.04"
+    }
+  ]
+}
